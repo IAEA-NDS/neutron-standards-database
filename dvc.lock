@@ -36,7 +36,7 @@ stages:
       nfiles: 23
   create_database:
     cmd: python codes/create_derived_database.py --gmapi_rev '4c4fbc1' --dbname 'data'
-      --ops 'remove_sacs_data' 'add_mannhart_sacs'
+      --ops 'remove_sacs_data' 'add_mannhart_sacs2'
     deps:
     - path: codes/create_derived_database.py
       md5: 64ddf375d17c6860de79525e0c9d843b
@@ -46,8 +46,8 @@ stages:
       size: 8638475
     outs:
     - path: database/testdata.json
-      md5: 546b60371cb32af6f68a9011b18b84aa
-      size: 8257459
+      md5: e78b708e4aa7e67e88b9eeaba5d68b19
+      size: 8253373
   evaluate_database:
     cmd: python codes/produce_result.py --gmapi_rev '4c4fbc1' --correct_ppp --fix_sacs_jacobian
       --maxiter 30 --rtol 0.001 --atol 0.001 --lmb 1e-08 --rel_to_std2017
@@ -59,16 +59,16 @@ stages:
       md5: c6b1a92d69458380c82d01564cf6fb4f
       size: 6730
     - path: database/testdata.json
-      md5: 546b60371cb32af6f68a9011b18b84aa
-      size: 8257459
+      md5: e78b708e4aa7e67e88b9eeaba5d68b19
+      size: 8253373
     - path: eval2017/
       md5: 84e5a49db39b9953aa5e2bce77bceb34.dir
       size: 120190
       nfiles: 37
     outs:
     - path: results/
-      md5: 6e8f39c0fd46f43c5fc89a00e3d0fae6.dir
-      size: 139523
+      md5: 5d3497668f57bb2f66e5a23998c5a7e2.dir
+      size: 139374
       nfiles: 37
   evaluate_database2017:
     cmd: python codes/produce_std2017_result.py --gmapi_rev '4c4fbc1'

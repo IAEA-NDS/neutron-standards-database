@@ -7,7 +7,7 @@ params_dbcreation:
   keep_dummy: False
   ops:
     - remove_sacs_data
-    - add_mannhart_sacs
+    - add_mannhart_sacs2
 params_eval:
   gmapi_rev: '4c4fbc1'
   correct_ppp: True
