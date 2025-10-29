@@ -50,7 +50,7 @@ stages:
       size: 8253373
   evaluate_database:
     cmd: python codes/produce_result.py --gmapi_rev '4c4fbc1' --correct_ppp --fix_sacs_jacobian
-      --maxiter 30 --rtol 0.001 --atol 0.001 --lmb 1e-08 --rel_to_std2017
+      --maxiter 30 --rtol 0.001 --atol 0.001 --lmb 1e-08
     deps:
     - path: codes/produce_result.py
       md5: 2b72a37fc2e30d1bc69ae31c6a44387e
@@ -67,8 +67,8 @@ stages:
       nfiles: 37
     outs:
     - path: results/
-      md5: 5d3497668f57bb2f66e5a23998c5a7e2.dir
-      size: 139374
+      md5: 3ace01e68f609e3260b13691b43fb099.dir
+      size: 131361
       nfiles: 37
   evaluate_database2017:
     cmd: python codes/produce_std2017_result.py --gmapi_rev '4c4fbc1'

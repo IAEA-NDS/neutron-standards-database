@@ -19,4 +19,4 @@ params_eval:
   lmb: 1e-8
   no_reject: False
   no_conv_req: False
-  rel_to_std2017: True
+  rel_to_std2017: False
